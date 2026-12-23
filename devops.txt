@@ -1,0 +1,8 @@
+My DevOps Learning
+
+1. Linux
+2. Networking
+3. Git
+4. Docker
+5. Kubernetes
+6. AWS
