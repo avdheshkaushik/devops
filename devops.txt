@@ -6,3 +6,5 @@ My DevOps Learning
 4. Docker
 5. Kubernetes
 6. AWS
+7. Azure 
+
